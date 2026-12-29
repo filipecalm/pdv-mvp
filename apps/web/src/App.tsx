@@ -133,7 +133,7 @@ export function App() {
       setToken(data.token);
     } catch {
       setOk(false);
-      setMessage("API indisponível. Confira se está em :3001.");
+      setMessage("Não foi possível acessar o sistema agora. Tente novamente mais tarde.");
     } finally {
       setLoggingIn(false);
     }
@@ -254,7 +254,7 @@ export function App() {
       <div className="shell login-shell">
         <section className="login-panel">
           <p className="eyebrow">Caixa · demo</p>
-          <h1>PDV MVP</h1>
+          <h1>Ponto de Venda</h1>
           <p className="lead">
             Entre para abrir o turno e vender. Fluxo pensado para teclado e
             velocidade.
@@ -295,7 +295,7 @@ export function App() {
       <header className="topbar">
         <div>
           <p className="eyebrow">Turno aberto</p>
-          <h1>PDV MVP</h1>
+          <h1>Ponto de Venda</h1>
         </div>
         <div className="topbar-meta">
           <div>
